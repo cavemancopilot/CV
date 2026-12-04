@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Konstantin Gorshenin — IT leader with 22+ years of experience. Currently Region IT Director at Midea (Fortune 500). Interactive career tree from 2004 to present.">
+    <meta property="og:title" content="Konstantin Gorshenin · Career Tree · Midea IT Director">
+    <meta property="og:description" content="Grow through 22 years of IT leadership, cloud migrations, and team building. Latest: Region IT Director at Midea, driving digitalization & AI.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://your-domain.com/cv-gorshenin">
+    <title>Konstantin Gorshenin · Career Tree · Midea IT Director</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-primary: #05070f;
+            --bg-gradient-start: #0a1022;
+            --bg-gradient-end: #020308;
+            --text-primary: #eef2ff;
+            --card-bg: rgba(10, 16, 28, 0.7);
+            --card-hover: rgba(22, 32, 55, 0.85);
+            --border-glow: rgba(76, 110, 245, 0.3);
+            --accent: #4c6ef5;
+            --accent-light: #7c9eff;
+            --year-bg: #4c6ef5;
+        }
+        body.light-mode {
+            --bg-primary: #f2f5fa;
+            --bg-gradient-start: #e9edf4;
+            --bg-gradient-end: #dce2ec;
+            --text-primary: #111827;
+            --card-bg: rgba(245, 248, 250, 0.85);
+            --card-hover: rgba(255, 255, 255, 0.95);
+            --border-glow: rgba(76, 110, 245, 0.5);
+            --accent: #3b5bdb;
+            --accent-light: #5b7ef0;
+            --year-bg: #3b5bdb;
+        }
+
+        body {
+            background: var(--bg-primary);
+            font-family: 'Inter', sans-serif;
+            color: var(--text-primary);
+            line-height: 1.5;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            transition: background 0.3s ease, color 0.2s ease;
+        }
+
+        .bg-forest {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            background: radial-gradient(circle at 20% 30%, var(--bg-gradient-start), var(--bg-gradient-end));
+            transition: background 0.3s ease;
+        }
+        .bg-forest::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(45deg, rgba(76,110,245,0.02) 0px, rgba(76,110,245,0.02) 2px, transparent 2px, transparent 12px);
+            pointer-events: none;
+        }
+
+        .floating-icons {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+            overflow: hidden;
+        }
+        .float-icon {
+            position: absolute;
+            font-size: clamp(1rem, 2.5vw, 2rem);
+            opacity: 0.12;
+            color: var(--accent-light);
+            animation: floatDrift 22s infinite alternate ease-in-out;
+            will-change: transform;
+            transition: transform 0.05s linear;
+        }
+        @keyframes floatDrift {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            100% { transform: translate(12px, 20px) rotate(5deg); }
+        }
+        body.light-mode .float-icon { opacity: 0.08; color: #4c6ef5; }
+
+        .magic-cursor {
+            width: 8px;
+            height: 8px;
+            background: var(--accent-light);
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.1s;
+            box-shadow: 0 0 12px var(--accent);
+        }
+        @media (max-width: 768px) { .magic-cursor { display: none; } }
+
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-track { background: #11161f; }
+        ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 10px; }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem 1.8rem 5rem;
+            position: relative;
+        }
+
+        .hero-tree {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 3rem;
+            gap: 1.5rem;
+        }
+        .acorn-badge {
+            background: linear-gradient(145deg, #2a354f, #101624);
+            padding: 0.2rem 1rem;
+            border-radius: 100px;
+            width: fit-content;
+            font-size: 0.75rem;
+            font-weight: 600;
+            border: 1px solid var(--border-glow);
+            backdrop-filter: blur(4px);
+        }
+        h1 {
+            font-size: clamp(2.4rem, 7vw, 4rem);
+            font-weight: 800;
+            background: linear-gradient(135deg, #ffffff, #a7bdff, #c084fc);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: -0.02em;
+        }
+        body.light-mode h1 {
+            background: linear-gradient(135deg, #1f2a4e, #3b5bdb, #6b47b3);
+            -webkit-background-clip: text;
+            background-clip: text;
+        }
+        .contact-chip {
+            background: rgba(255,255,255,0.04);
+            backdrop-filter: blur(6px);
+            padding: 0.45rem 1rem;
+            border-radius: 60px;
+            font-size: 0.8rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border: 0.5px solid rgba(255,255,255,0.1);
+        }
+        .glass-intro {
+            background: var(--card-bg);
+            backdrop-filter: blur(14px);
+            border-radius: 1.8rem;
+            padding: 1.5rem 2rem;
+            margin: 1rem 0 2rem;
+            border: 1px solid var(--border-glow);
+        }
+        .theme-toggle {
+            background: rgba(255,255,255,0.08);
+            border: none;
+            border-radius: 60px;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            font-size: 0.8rem;
+            backdrop-filter: blur(4px);
+            color: var(--text-primary);
+            transition: 0.2s;
+        }
+        .tree-title {
+            font-size: 1.9rem;
+            font-weight: 700;
+            margin: 2rem 0 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .tree-sub {
+            color: #8e9fd1;
+            margin-bottom: 2.5rem;
+            border-left: 3px solid var(--accent);
+            padding-left: 1rem;
+        }
+        .timeline-tree {
+            position: relative;
+            padding-left: 2rem;
+        }
+        .timeline-tree::before {
+            content: '';
+            position: absolute;
+            left: 18px;
+            top: 12px;
+            bottom: 20px;
+            width: 3px;
+            background: linear-gradient(to bottom, var(--accent), #a855f7, var(--accent));
+            border-radius: 4px;
+            box-shadow: 0 0 6px var(--accent);
+            transition: box-shadow 0.2s;
+            z-index: 0;
+        }
+        .trunk-glow {
+            box-shadow: 0 0 12px var(--accent), 0 0 20px rgba(76,110,245,0.5);
+        }
+        .tree-item {
+            position: relative;
+            margin-bottom: 2.8rem;
+            opacity: 0;
+            transform: translateX(-20px);
+            transition: opacity 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.1), transform 0.6s ease;
+        }
+        .tree-item.revealed {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .tree-node {
+            position: absolute;
+            left: -4px;
+            top: 12px;
+            width: 16px;
+            height: 16px;
+            background: var(--accent);
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px rgba(76, 110, 245, 0.3), 0 0 0 8px rgba(76, 110, 245, 0.1);
+            z-index: 2;
+            transition: all 0.2s;
+        }
+        .tree-item:hover .tree-node {
+            background: #f0a6ff;
+            box-shadow: 0 0 0 6px rgba(168, 85, 247, 0.5);
+            transform: scale(1.2);
+        }
+        .tree-branch {
+            position: absolute;
+            left: 18px;
+            top: 19px;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--accent), #aa7eff);
+            transition: width 0.5s cubic-bezier(0.22, 0.97, 0.36, 1.1);
+            z-index: 1;
+        }
+        .tree-item.revealed .tree-branch { width: 32px; }
+        .year-marker {
+            position: absolute;
+            left: -45px;
+            top: 8px;
+            background: var(--year-bg);
+            backdrop-filter: blur(8px);
+            padding: 4px 10px;
+            border-radius: 60px;
+            font-size: 0.7rem;
+            font-weight: 800;
+            font-family: 'Courier New', monospace;
+            color: white;
+            white-space: nowrap;
+            opacity: 0;
+            transform: translateX(-10px);
+            transition: opacity 0.4s ease, transform 0.3s ease;
+            pointer-events: none;
+            box-shadow: 0 0 8px var(--accent);
+            z-index: 5;
+        }
+        .tree-item.revealed .year-marker {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .pulse-once {
+            animation: yearPulse 0.5s ease-out;
+        }
+        @keyframes yearPulse {
+            0% { transform: scale(1); background: var(--accent); }
+            50% { transform: scale(1.1); background: #a855f7; box-shadow: 0 0 16px #a855f7; }
+            100% { transform: scale(1); background: var(--year-bg); }
+        }
+        .tree-card {
+            margin-left: 68px;
+            background: var(--card-bg);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--border-glow);
+            border-radius: 1.5rem;
+            padding: 1.2rem 1.6rem;
+            transition: all 0.25s ease;
+            box-shadow: 0 12px 22px -12px rgba(0,0,0,0.5);
+        }
+        .tree-card:hover {
+            background: var(--card-hover);
+            border-color: var(--accent-light);
+            transform: translateX(6px);
+        }
+        .tree-date {
+            font-family: monospace;
+            font-size: 0.75rem;
+            background: #1e2742;
+            display: inline-block;
+            padding: 0.2rem 0.8rem;
+            border-radius: 40px;
+            color: #bbd1ff;
+        }
+        .stat-badge {
+            display: inline-block;
+            background: rgba(76, 110, 245, 0.2);
+            border-radius: 40px;
+            padding: 0.1rem 0.6rem;
+            font-size: 0.65rem;
+            margin-left: 0.5rem;
+            font-weight: 600;
+        }
+        @media (max-width: 680px) {
+            .container { padding: 1.2rem; }
+            .timeline-tree { padding-left: 0.8rem; }
+            .timeline-tree::before { left: 10px; }
+            .tree-node { left: -6px; width: 12px; height: 12px; top: 12px; }
+            .tree-branch { left: 10px; top: 17px; }
+            .tree-card { margin-left: 38px; padding: 1rem; }
+            .tree-item.revealed .tree-branch { width: 20px; }
+            .year-marker { left: auto; right: 0; top: -20px; font-size: 0.6rem; padding: 2px 8px; }
+        }
+        .skills-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+            margin: 1.2rem 0;
+        }
+        .skill-tag {
+            background: rgba(76, 110, 245, 0.15);
+            border: 1px solid var(--border-glow);
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            backdrop-filter: blur(4px);
+            transition: 0.2s;
+        }
+        .grid-2col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .info-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border-radius: 1.5rem;
+            padding: 1.2rem 1.5rem;
+            border: 0.5px solid rgba(255,255,255,0.1);
+        }
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin: 2rem 0 1rem;
+            border-left: 5px solid var(--accent);
+            padding-left: 1rem;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px dashed rgba(255,255,255,0.2);
+            font-size: 0.8rem;
+        }
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .reveal-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        @media print {
+            .floating-icons, .magic-cursor, .theme-toggle, .bg-forest, .tree-branch, .tree-node { display: none; }
+            .timeline-tree::before { display: none; }
+            .tree-card { background: white; color: black; border: 1px solid #ccc; margin-left: 20px; }
+            .year-marker { background: #ccc; color: black; }
+            body, .container { background: white; color: black; padding: 0; }
+            .glass-intro, .info-card { background: #f0f0f0; color: black; }
+        }
+        .theme-toggle:focus-visible, .btn-fake:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    </style>
+</head>
+<body>
+<div class="bg-forest" id="bgForest"></div>
+<div class="floating-icons" id="floatingIcons"></div>
+<div class="magic-cursor" id="cursor"></div>
+<div class="container">
+    <div style="display: flex; justify-content: flex-end; margin-bottom: 1rem;">
+        <button class="theme-toggle" id="darkModeToggle" aria-label="Switch dark/light mode"><i class="fas fa-moon"></i> Light mode</button>
+    </div>
+    <div class="hero-tree">
+        <div>
+            <div class="acorn-badge"><i class="fas fa-tree"></i> 22+ years · deep roots & branching expertise</div>
+            <h1>Konstantin Gorshenin<br><span style="font-size: 1.2rem;">Горшенин Константин Эдуардович</span></h1>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1rem;">
+                <span class="contact-chip"><i class="fas fa-map-marker-alt"></i> Moscow (Novomoscovskaya)</span>
+                <span class="contact-chip"><i class="fas fa-phone-alt"></i> +7 (906) 723 98 58</span>
+                <span class="contact-chip"><i class="fas fa-envelope"></i> kgorshenin@gmail.com</span>
+            </div>
+        </div>
+        <div class="contact-chip" style="background:#10172b;"><i class="fas fa-bullseye"></i>target: Head of IT</div>
+    </div>
+
+    <div class="glass-intro reveal-on-scroll">
+        <i class="fas fa-seedling" style="color: #84cc16;"></i> <strong>🌳 current focus: Region IT Director at Midea (Fortune 500) — driving digitalization, AI & cross‑BU integrations</strong>
+        <p style="margin-top: 8px;">Currently leading IT for CIS countries at Midea. Orchestrating digital transformation, AI pilots, and seamless integrations with warehouses & customers. 22+ years of building IT departments, cloud migrations, and team leadership. Scroll down to see my full career tree 🌱</p>
+        <div style="margin-top: 10px;"><i class="fas fa-chart-line"></i> <strong>Stats snapshot:</strong> ↓32% IT budget cuts · 300+ users migrated · 7 SLA tiers · 22 yrs experience · Fortune 500 leadership</div>
+    </div>
+
+    <div class="tree-title">
+        <i class="fas fa-tree" style="color: #6ee7b7;"></i> 
+        <span>Career Tree · from seed to forest</span>
+    </div>
+    <div class="tree-sub">🌿 oldest rings (2004) ➜ fresh foliage (2025) — each branch reveals a year marker on scroll</div>
+    <div class="timeline-tree" id="careerTree"></div>
+
+    <div class="section-title reveal-on-scroll"><i class="fas fa-microchip"></i> Tech forest – roots & branches</div>
+    <div class="skills-cloud reveal-on-scroll">
+        <span class="skill-tag">Windows Server / AD</span><span class="skill-tag">MS Entra (Intune, Defender)</span><span class="skill-tag">MS Exchange / O365</span>
+        <span class="skill-tag">Azure / Hyper-V / Private Cloud</span><span class="skill-tag">Linux / Postfix / pfSense</span><span class="skill-tag">Cisco / CheckPoint</span>
+        <span class="skill-tag">1C / OpenAPI / BI</span><span class="skill-tag">Zabbix / ITSM/Helpdesk</span><span class="skill-tag">Directum RX / Bitrix24</span>
+        <span class="skill-tag">Asterisk IP telephony</span><span class="skill-tag">ERP implementation</span><span class="skill-tag">Team building & motivation</span>
+        <span class="skill-tag">Budget engineering</span><span class="skill-tag">Digitalization & AI</span>
+    </div>
+
+    <div class="grid-2col">
+        <div class="info-card reveal-on-scroll">
+            <i class="fas fa-brain"></i> <strong>Soft canopy</strong>
+            <ul style="margin-top: 10px; list-style: none;">
+                <li>🌿 Stress resistance · crisis mode expert</li>
+                <li>🌱 Staff training & recruitment alchemy</li>
+                <li>🍃 Cross-department negotiation · vendor magic</li>
+                <li>🌳 Lean IT & cost reduction obsession</li>
+            </ul>
+        </div>
+        <div class="info-card reveal-on-scroll">
+            <i class="fas fa-language"></i> <strong>Linguistic acorns</strong>
+            <ul style="margin-top: 10px; list-style: none;">
+                <li>🇷🇺 Russian — native</li>
+                <li>🇬🇧 English — C2 (full professional)</li>
+             
+            </ul>
+        </div>
+        
+        <div class="info-card reveal-on-scroll">
+            <i class="fas fa-medal"></i> <strong>Fruitful projects</strong>
+            <ul style="margin-top: 10px; list-style: none;">
+                <li>🍎 Helpdesk from scratch · SLA frameworks</li>
+                <li>🍊 Full ERP & CRM (WorkForce, Bitrix24)</li>
+                <li>🍇 Cloud migrations (Azure, O365)</li>
+                <li>🍒 Iiko POS & IP telephony rollouts</li>
+                <li>🤖 AI & digitalization at Midea</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">
+        <i class="fas fa-sprout"></i> Recommendations available on request · <i class="fas fa-envelope"></i> kgorshenin@gmail.com · +7 (906) 7239858 <br>
+        “I don’t just manage IT — I grow ecosystems.”
+    </div>
+</div>
+
+<script>
+    // JOBS DATA — from oldest (2004) to newest (2022+ Midea)
+    const jobs = [
+        { period: "Jun 2004 – Apr 2007", yearStart: "2004", role: "Helpdesk Lead · IT Outsourcing manager", company: "Sakhinfo", stats: "built 200‑seat net", description: ["Led team of 7 helpdesk engineers + 12 outsourcing staff — built 200‑seat network from zero.","Designed wired & wireless infrastructure, project documentation, SLA for BP‑Rosneft.","Active Directory, MS ISA, Exchange, Symantec AV, backup strategies.","Client IT consulting, equipment accounting, monthly financial reporting."] },
+        { period: "Apr 2007 – Nov 2007", yearStart: "2007", role: "IT Specialist (sole responsible)", company: "Baker Hughes BV", stats: "100% uptime", description: ["Full user & network support, backup/restore, vendor management.","AD administration, incident escalation, SLA enforcement.","Completed projects: access control systems, telephony, server room migration."] },
+        { period: "Dec 2007 – Apr 2009", yearStart: "2007", role: "IT Specialist (single hand)", company: "De Beers Moscow", stats: "budget owner", description: ["Solo IT: infrastructure support, backup, hardware/software procurement.","Managed annual IT budget, implemented Active Directory policies.","Vendor negotiations and global team coordination."] },
+        { period: "Apr 2009 – May 2012", yearStart: "2009", role: "Opening SysAdmin · one‑man army", company: "Sempreks · Aquamarine Hotel", stats: "startup hero", description: ["Built IT from scratch: cabling, servers (AD, Exchange 2007), WiFi (Nortel), Cisco routers, CheckPoint VPN.","Deployed hotel management systems, Joomla CMS, backup (BackupExec).","Budget control, user training, post‑opening support."] },
+        { period: "May 2012 – Jun 2015", yearStart: "2012", role: "IT Director · leading 6 engineers", company: "Ex Libris · Media research", stats: "↓32% costs", description: ["Reduced operational costs (mobile, hardware) and reinvested savings.","Launched company‑wide helpdesk with SLA/OLA, ITSM, training for 300 users.","ERP implementation (WorkForce Track) — process mapping to go‑live.","IP telephony (Asterisk), CRM (Bitrix24), and media analytics platform.","Infra: 16 servers, Zabbix, OwnCloud, Exchange, Hyper‑V, Cisco."] },
+        { period: "Jun 2015 – Jun 2019", yearStart: "2015", role: "IT Manager · team lead", company: "Stage Entertainment Russia", stats: "Azure migration", description: ["Migrated legacy domain + on‑prem to MS Azure — cost reduction & resilience.","Optimized IT spending (vendor renegotiation, cloud tuning).","Tech advisor for international software launches.","Infrastructure: Hyper‑V, MS Server, O365, pfSense, Azure AD sync."] },
+        { period: "Jun 2019 – 2022", yearStart: "2019", role: "Head of IT Department · built from scratch", company: "Vizor / Betskoy", stats: "100% cloud", description: ["100% cloud infrastructure (virtual servers + SaaS) — agility & scalability.","Designed IT helpdesk, SLA framework, incident management culture.","Led Directum RX (EDMS) rollout: requirements, vendor selection, process maps.","Budget owner, hardware/software procurement, IP telephony launch.","1C partnership, cross‑department IT consulting, team building."] },
+        { period: "2022 – present", yearStart: "2022", role: "Region IT Director (CIS countries)", company: "Midea Corporation · Fortune 500", stats: "digitalization & AI", description: [
+            "Project management across departments and cross-BU initiatives — orchestrating complex IT integrations.",
+            "Led integrations with customers and warehouses (supply chain, EDI, API management using OpenAPI).",
+            "Full budget control for IT in the CIS region, optimizing costs while scaling capabilities.",
+            "IT support for business units: users, infrastructure, security (MS Entra, Intune, Endpoint Defender).",
+            "Digitalization & AI: driving automation, BI dashboards, and pilot AI projects for operational efficiency.",
+            "Tech stack: MS Entra (Intune, Defender), backup solutions, private cloud, MS Server (AD, GP), 1C, OpenAPI, BI."
+        ] }
+    ];
+
+    function renderTree() {
+        let html = '';
+        jobs.forEach(job => {
+            html += `
+                <div class="tree-item">
+                    <div class="tree-node" data-year="${job.yearStart}"></div>
+                    <div class="tree-branch"></div>
+                    <div class="year-marker"><i class="fas fa-calendar-alt"></i> ${job.yearStart}</div>
+                    <div class="tree-card">
+                        <span class="tree-date"><i class="far fa-calendar-alt"></i> ${job.period} <span class="stat-badge"><i class="fas fa-chart-simple"></i> ${job.stats}</span></span>
+                        <div class="tree-role">${job.role}</div>
+                        <div class="tree-company"><i class="fas fa-building"></i> ${job.company}</div>
+                        <ul class="tree-desc">
+                            ${job.description.map(line => `<li><i class="fas fa-leaf"></i> ${line}</li>`).join('')}
+                        </ul>
+                    </div>
+                </div>
+            `;
+        });
+        document.getElementById('careerTree').innerHTML = html;
+    }
+    renderTree();
+
+    // intersection observer for tree items + pulse year marker
+    const treeItems = document.querySelectorAll('.tree-item');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('revealed');
+                const yearMarker = entry.target.querySelector('.year-marker');
+                if (yearMarker && !yearMarker.dataset.pulsed) {
+                    yearMarker.classList.add('pulse-once');
+                    yearMarker.dataset.pulsed = 'true';
+                    setTimeout(() => yearMarker.classList.remove('pulse-once'), 500);
+                }
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2, rootMargin: "0px 0px -60px 0px" });
+    treeItems.forEach(item => observer.observe(item));
+
+    // reveal other sections
+    const revealElements = document.querySelectorAll('.reveal-on-scroll');
+    const generalObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+    }, { threshold: 0.2 });
+    revealElements.forEach(el => generalObserver.observe(el));
+
+    // trunk glow on scroll
+    const trunkElement = document.querySelector('.timeline-tree');
+    window.addEventListener('scroll', () => {
+        const scrolled = window.scrollY;
+        if (scrolled > 200) trunkElement.classList.add('trunk-glow');
+        else trunkElement.classList.remove('trunk-glow');
+        const bg = document.getElementById('bgForest');
+        if (bg) bg.style.background = `radial-gradient(circle at ${30 + scrolled * 0.01}% 20%, var(--bg-gradient-start), var(--bg-gradient-end))`;
+    });
+
+    // tooltip on node hover
+    document.querySelectorAll('.tree-node').forEach(node => {
+        const year = node.getAttribute('data-year');
+        node.setAttribute('title', `🌱 Roots planted in ${year}`);
+    });
+
+    // dark mode toggle with localStorage
+    const toggle = document.getElementById('darkModeToggle');
+    if (localStorage.getItem('theme') === 'light') document.body.classList.add('light-mode');
+    toggle.addEventListener('click', () => {
+        document.body.classList.toggle('light-mode');
+        const isLight = document.body.classList.contains('light-mode');
+        localStorage.setItem('theme', isLight ? 'light' : 'dark');
+        toggle.innerHTML = isLight ? '<i class="fas fa-sun"></i> Dark mode' : '<i class="fas fa-moon"></i> Light mode';
+    });
+    if (document.body.classList.contains('light-mode')) toggle.innerHTML = '<i class="fas fa-sun"></i> Dark mode';
+
+    // custom cursor (desktop only)
+    const cursor = document.getElementById('cursor');
+    if (cursor && !('ontouchstart' in window)) {
+        document.addEventListener('mousemove', (e) => { cursor.style.left = e.clientX - 4 + 'px'; cursor.style.top = e.clientY - 4 + 'px'; });
+        document.body.addEventListener('mouseleave', () => cursor.style.opacity = '0');
+        document.body.addEventListener('mouseenter', () => cursor.style.opacity = '1');
+    }
+
+    // floating icons (reduced count for performance)
+    const iconsContainer = document.getElementById('floatingIcons');
+    const iconClasses = ['fas fa-leaf', 'fas fa-tree', 'fas fa-seedling', 'fas fa-sprout'];
+    for (let i = 0; i < 28; i++) {
+        const icon = document.createElement('i');
+        icon.className = `${iconClasses[i % iconClasses.length]} float-icon`;
+        icon.style.fontSize = `${Math.random() * 24 + 14}px`;
+        icon.style.left = `${Math.random() * 100}%`;
+        icon.style.top = `${Math.random() * 100}%`;
+        icon.style.animationDelay = `${Math.random() * 15}s`;
+        icon.style.animationDuration = `${18 + Math.random() * 30}s`;
+        iconsContainer.appendChild(icon);
+    }
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+        if (!ticking) {
+            requestAnimationFrame(() => {
+                const scrollY = window.scrollY;
+                document.querySelectorAll('.float-icon').forEach((icon, idx) => {
+                    const speed = 0.03 + (idx % 5) * 0.01;
+                    icon.style.transform = `translate(${Math.sin(scrollY * 0.002 + idx) * 8}px, ${scrollY * speed * 0.3}px)`;
+                });
+                ticking = false;
+            });
+            ticking = true;
+        }
+    });
+
+    // force first items reveal if already visible
+    setTimeout(() => {
+        treeItems.forEach(item => { if (item.getBoundingClientRect().top < window.innerHeight - 100) item.classList.add('revealed'); });
+        revealElements.forEach(el => { if (el.getBoundingClientRect().top < window.innerHeight - 80) el.classList.add('visible'); });
+    }, 200);
+</script>
+</body>
+</html>
